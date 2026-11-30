@@ -219,3 +219,6 @@ The “Selected Bibliography” page contains a selection of recommended reading
         <a href="https://www.jstor.org/site/southern-university/opinions-regarding-slavery-slave-narratives/?so=item_title_str_asc/">Opinions Regarding Slavery: Slave Narratives</a>
     </li>
 </ul>
+
+
+{% include back_to_top.html %}

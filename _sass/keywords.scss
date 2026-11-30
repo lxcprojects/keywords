@@ -1,6 +1,7 @@
 @use "variables" as *;
 @use "collection.scss";
 @use "./document-page.scss";
+@use "back-to-top";
 
 main {
     a:not(.badge) {

@@ -1,0 +1,12 @@
+<button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+  <span aria-hidden="true">&uarr;</span>
+</button>
+<script>
+  document.getElementById("back-to-top").addEventListener("click", function (event) {
+    event.preventDefault();
+    window.scrollTo(0, 0);
+    if (window.location.hash) {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+  });
+</script>
