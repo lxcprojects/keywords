@@ -4,6 +4,10 @@
 @use "back-to-top";
 
 main {
+    .post-content {
+        overflow-x: auto;
+    }
+
     a:not(.badge) {
         color: $dark-background;
 
